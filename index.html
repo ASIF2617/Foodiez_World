@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Foodiez_World — Premium food delivery at your doorstep. Discover the finest restaurants and best-selling dishes delivered fresh and fast." />
+    <title>Foodiez_World — Finest Food, Delivered</title>
+    <!-- Google Fonts: Playfair Display + Lora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+
+    <!-- Navigation Section -->
+    <nav class="navbar">
+      <div class="nav-brand">
+        <span class="brand-icon">🍽</span>
+        <span class="brand-name">Foodiez<span class="brand-accent">_World</span></span>
+      </div>
+      <ul class="navlist">
+        <li class="listitem"><a class="navitem" href="#home">Home</a></li>
+        <li class="listitem"><a class="navitem" href="#about">About</a></li>
+        <li class="listitem"><a class="navitem" href="#best-sellers">Best Sellers</a></li>
+        <li class="listitem"><a class="navitem" href="#best-restaurants">Best Restaurants</a></li>
+        <li class="listitem"><a class="navitem" href="#top-restaurants">Top Picks</a></li>
+        <li class="listitem"><a class="navitem" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <hr />
+
+    <!-- Hero Section -->
+    <header id="home" class="header">
+      <p class="hero-label">Premium Food Delivery</p>
+      <h1 class="heading">Crafted Flavours,<br />Delivered to Your Door</h1>
+      <p class="heropara">
+        Experience restaurant-quality meals from the world's finest kitchens —
+        arriving at your doorstep, perfectly timed, every single time.
+        Foodiez_World partners only with the best.
+      </p>
+      <div class="hero-actions">
+        <button class="btn" id="hero-order-btn">
+          <img class="btnlogo" src="https://cdn-icons-png.flaticon.com/128/9431/9431878.png" alt="Order icon" />
+          Order Now
+        </button>
+        <a class="btn-ghost" href="#best-sellers">Explore Menu</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">50K+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">200+</span>
+          <span class="stat-label">Partner Restaurants</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">30 min</span>
+          <span class="stat-label">Average Delivery</span>
+        </div>
+      </div>
+    </header>
+
+    <hr />
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <p class="section-label">Who We Are</p>
+      <h2 class="sectiontitle">Built by Food Lovers,<br />for Food Lovers</h2>
+      <p>
+        Foodiez_World was born from a single belief — great food deserves great delivery.
+        We are a team of culinarily obsessed technologists who handpick only the finest
+        restaurants in your city. Every partner kitchen is vetted for quality, consistency,
+        and craft, so every order you place is a guarantee of excellence.
+      </p>
+      <div class="about-features">
+        <div class="feature-item">
+          <span class="feature-icon">🔥</span>
+          <h3 class="feature-title">Always Fresh</h3>
+          <p class="feature-desc">Prepared to order, never pre-packaged.</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">⚡</span>
+          <h3 class="feature-title">Lightning Fast</h3>
+          <p class="feature-desc">Guaranteed under 30 minutes or it's on us.</p>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🏆</span>
+          <h3 class="feature-title">Curated Quality</h3>
+          <p class="feature-desc">Only top-rated restaurants make our list.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Best Sellers Section -->
+    <section id="best-sellers" class="bestsellers">
+      <p class="section-label">Customer Favourites</p>
+      <h2 class="sectiontitle">Our Best Sellers</h2>
+
+      <!-- Food Card 1 -->
+      <article id="card-pizza">
+        <div class="card-badge">🔥 Trending</div>
+        <img
+          src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=600&q=80"
+          alt="Spicy Pepperoni Pizza"
+        />
+        <div class="card-meta">
+          <span class="card-tag">Italian</span>
+          <span class="card-rating">★ 4.9</span>
+        </div>
+        <h3>Spicy Pepperoni Pizza</h3>
+        <p>
+          Loaded with premium spicy pepperoni, molten mozzarella, and our
+          signature wood-fired tomato sauce on a hand-stretched crust.
+        </p>
+        <div class="card-footer">
+          <span class="card-price">₹ 549</span>
+          <button class="btn" id="btn-pizza">
+            <img class="btnlogo" src="https://cdn-icons-png.flaticon.com/128/9431/9431878.png" alt="Order" />
+            Order Now
+          </button>
+        </div>
+      </article>
+
+      <!-- Food Card 2 -->
+      <article id="card-tikka">
+        <div class="card-badge">Chef's Pick</div>
+        <img
+          src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80"
+          alt="Chicken Tikka Masala"
+        />
+        <div class="card-meta">
+          <span class="card-tag">Indian</span>
+          <span class="card-rating">★ 4.8</span>
+        </div>
+        <h3>Chicken Tikka Masala</h3>
+        <p>
+          Tender grilled chicken bathed in a velvety, aromatic tomato cream sauce —
+          a timeless classic that wins every time.
+        </p>
+        <div class="card-footer">
+          <span class="card-price">₹ 429</span>
+          <button class="btn" id="btn-tikka">
+            <img class="btnlogo" src="https://cdn-icons-png.flaticon.com/128/9431/9431878.png" alt="Order" />
+            Order Now
+          </button>
+        </div>
+      </article>
+
+      <!-- Food Card 3 -->
+      <article id="card-sushi">
+        <img
+          src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=600&q=80"
+          alt="Dragon Sushi Roll"
+        />
+        <div class="card-meta">
+          <span class="card-tag">Japanese</span>
+          <span class="card-rating">★ 4.9</span>
+        </div>
+        <h3>Dragon Sushi Roll</h3>
+        <p>
+          A beautifully crafted roll with fresh eel, crisp cucumber, topped with
+          avocado, toasted sesame, and authentic eel sauce.
+        </p>
+        <div class="card-footer">
+          <span class="card-price">₹ 699</span>
+          <button class="btn" id="btn-sushi">
+            <img class="btnlogo" src="https://cdn-icons-png.flaticon.com/128/9431/9431878.png" alt="Order" />
+            Order Now
+          </button>
+        </div>
+      </article>
+
+      <!-- Food Card 4 -->
+      <article id="card-burger">
+        <div class="card-badge">New</div>
+        <img
+          src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+          alt="Double Smash Cheeseburger"
+        />
+        <div class="card-meta">
+          <span class="card-tag">American</span>
+          <span class="card-rating">★ 4.7</span>
+        </div>
+        <h3>Double Smash Cheeseburger</h3>
+        <p>
+          Two perfectly smashed beef patties layered with melted cheddar, crisp
+          lettuce, caramelised onions, and house sauce.
+        </p>
+        <div class="card-footer">
+          <span class="card-price">₹ 499</span>
+          <button class="btn" id="btn-burger">
+            <img class="btnlogo" src="https://cdn-icons-png.flaticon.com/128/9431/9431878.png" alt="Order" />
+            Order Now
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <hr />
+
+    <!-- Best Restaurants Section -->
+    <section id="best-restaurants">
+      <p class="section-label">Handpicked for You</p>
+      <h2 class="sectiontitle">Best Restaurants</h2>
+
+      <!-- Restaurant Card 1 -->
+      <article id="card-spice">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80"
+          alt="The Spice Symphony restaurant interior"
+        />
+        <div class="card-meta">
+          <span class="card-tag">Multi-Cuisine</span>
+          <span class="card-rating">★ 4.8</span>
+        </div>
+        <h3>The Spice Symphony</h3>
+        <p>
+          An orchestral blend of authentic spices from six cuisines, curated by
+          award-winning chefs in an elegant, intimate setting.
+        </p>
+        <button class="btn" id="btn-spice">View Menu</button>
+      </article>
+
+      <!-- Restaurant Card 2 -->
+      <article id="card-bella">
+        <img
+          src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80"
+          alt="La Bella Pizzeria restaurant"
+        />
+        <div class="card-meta">
+          <span class="card-tag">Italian</span>
+          <span class="card-rating">★ 4.9</span>
+        </div>
+        <h3>La Bella Pizzeria</h3>
+        <p>
+          Authentic Neapolitan wood-fired pizzas and handmade pasta crafted
+          daily by second-generation Italian chefs.
+        </p>
+        <button class="btn" id="btn-bella">View Menu</button>
+      </article>
+    </section>
+
+    <hr />
+
+    <!-- Top Restaurants Section -->
+    <section id="top-restaurants">
+      <p class="section-label">Critics' Choice</p>
+      <h2 class="sectiontitle">Top Restaurants</h2>
+
+      <!-- Restaurant Card 3 -->
+      <article id="card-tokyo">
+        <img
+          src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800&q=80"
+          alt="Tokyo Zen Sushi bar"
+        />
+        <div class="card-meta">
+          <span class="card-tag">Japanese</span>
+          <span class="card-rating">★ 5.0</span>
+        </div>
+        <h3>Tokyo Zen Sushi</h3>
+        <p>
+          Minimalist, elegant, and precision-driven — every roll is a work of
+          art prepared with the freshest seasonal ingredients.
+        </p>
+        <button class="btn" id="btn-tokyo">View Menu</button>
+      </article>
+
+      <!-- Restaurant Card 4 -->
+      <article id="card-gourmet">
+        <img
+          src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&q=80"
+          alt="Gourmet Burger Joint"
+        />
+        <div class="card-meta">
+          <span class="card-tag">American</span>
+          <span class="card-rating">★ 4.7</span>
+        </div>
+        <h3>Gourmet Burger Joint</h3>
+        <p>
+          Juicy, towering smash burgers with in-house aged beef patties, served
+          with truffle fries and signature craft dips.
+        </p>
+        <button class="btn" id="btn-gourmet">View Menu</button>
+      </article>
+    </section>
+
+    <hr />
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <p class="section-label">Get in Touch</p>
+      <h2 class="sectiontitle">Contact Us</h2>
+      <form action="#" method="POST" id="contact-form">
+        <div>
+          <label for="userName">Your Name</label>
+          <input type="text" id="userName" name="userName" placeholder="e.g. Arjun Sharma" required />
+        </div>
+        <div>
+          <label for="userEmail">Email Address</label>
+          <input type="email" id="userEmail" name="userEmail" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="userMobile">Mobile Number</label>
+          <input type="tel" id="userMobile" name="userMobile" placeholder="+91 98765 43210" required />
+        </div>
+        <button class="btn" id="contact-submit-btn" type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <hr />
+
+    <!-- Footer Section -->
+    <footer>
+      <div class="footer-brand">
+        <span class="brand-icon">🍽</span>
+        <span class="brand-name">Foodiez<span class="brand-accent">_World</span></span>
+      </div>
+      <h3 class="sectiontitle">Connect With Us</h3>
+      <p class="footer-tagline">
+        Follow us for exclusive offers, new restaurant launches, and food stories.
+      </p>
+      <ul>
+        <li>
+          <a href="https://linkedin.com" target="_blank" id="link-linkedin">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn Logo" width="22" height="22" />
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="https://twitter.com" target="_blank" id="link-twitter">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg" alt="Twitter Logo" width="22" height="22" />
+            Twitter
+          </a>
+        </li>
+        <li>
+          <a href="https://youtube.com" target="_blank" id="link-youtube">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube Logo" width="26" height="18" />
+            YouTube
+          </a>
+        </li>
+        <li>
+          <a href="https://instagram.com" target="_blank" id="link-instagram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo" width="22" height="22" />
+            Instagram
+          </a>
+        </li>
+      </ul>
+      <p>&copy; 2026 Foodiez_World. All rights reserved.</p>
+    </footer>
+
+  </body>
+</html>

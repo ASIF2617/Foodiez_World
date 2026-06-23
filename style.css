@@ -1,0 +1,832 @@
+/* =============================================
+   WHISKY PEAT DESIGN SYSTEM — Foodiez_World
+   Colors:
+     Primary:   #F0E6D1  (cream — headings, text)
+     Secondary: #A89574  (oak — borders, captions)
+     Tertiary:  #D17A2C  (burnt orange — sole CTA accent)
+     Neutral:   #0F0B08  (peat-smoke black — page base)
+     Surface:   #1A130E  (dark oak — cards, nav)
+   Typography:
+     Display/H1: Playfair Display 700
+     Body/Labels: Lora
+   ============================================= */
+
+
+/* =============================================
+   UNIVERSAL SELECTOR — Base Reset & Global Font
+   ============================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+
+/* =============================================
+   BODY — Dark Peat Base
+   ============================================= */
+body {
+  background-color: #0F0B08;
+  color: #F0E6D1;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.02rem;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+
+/* =============================================
+   HR — Subtle Oak Divider (NO gradients per spec)
+   ============================================= */
+hr {
+  border: none;
+  height: 1px;
+  background-color: #A89574;
+  opacity: 0.25;
+  margin: 0;
+}
+
+
+/* =============================================
+   CLASS SELECTOR — .navbar
+   ============================================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 18px 48px;
+  background-color: rgba(26, 19, 14, 0.96);
+  border-bottom: 1px solid rgba(168, 149, 116, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Brand logo in nav */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  font-size: 1.4rem;
+}
+
+.brand-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #F0E6D1;
+  letter-spacing: 0.01em;
+}
+
+.brand-accent {
+  color: #D17A2C;
+}
+
+/* CLASS SELECTOR — .navlist */
+.navlist {
+  list-style: none;
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/* CLASS SELECTOR — .listitem */
+.listitem {
+  list-style: none;
+}
+
+/* CLASS SELECTOR — .navitem */
+.navitem {
+  text-decoration: none;
+  color: #A89574;
+  font-family: 'Lora', serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 10px 16px;
+  border-radius: 2px;
+  display: inline-block;
+  transition: color 0.25s ease, border-color 0.25s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.navitem:hover {
+  color: #F0E6D1;
+  border-bottom-color: #D17A2C;
+}
+
+
+/* =============================================
+   ID SELECTOR — #home  /  CLASS — .header (Hero)
+   ============================================= */
+#home,
+.header {
+  text-align: center;
+  padding: 120px 48px 100px;
+  background-color: #0F0B08;
+  position: relative;
+}
+
+/* Small label above hero title */
+.hero-label {
+  font-family: 'Lora', serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #D17A2C;
+  margin-bottom: 20px;
+}
+
+/* CLASS SELECTOR — .heading */
+.heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #F0E6D1;
+  line-height: 1.1;
+  margin-bottom: 28px;
+}
+
+/* CLASS SELECTOR — .heropara */
+.heropara {
+  font-family: 'Lora', serif;
+  font-size: 1.02rem;
+  max-width: 600px;
+  margin: 0 auto 48px;
+  color: #A89574;
+  line-height: 1.7;
+}
+
+/* Hero CTA row */
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 72px;
+}
+
+/* Ghost link beside primary CTA */
+.btn-ghost {
+  font-family: 'Lora', serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #A89574;
+  text-decoration: none;
+  padding: 12px 20px;
+  border: 1px solid rgba(168, 149, 116, 0.35);
+  border-radius: 4px;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.btn-ghost:hover {
+  color: #F0E6D1;
+  border-color: #F0E6D1;
+}
+
+/* Hero Stats row */
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  max-width: 680px;
+  margin: 0 auto;
+  border: 1px solid rgba(168, 149, 116, 0.18);
+  border-radius: 6px;
+  background-color: #1A130E;
+  overflow: hidden;
+}
+
+.stat {
+  flex: 1;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #D17A2C;
+}
+
+.stat-label {
+  font-family: 'Lora', serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #A89574;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 60px;
+  background-color: rgba(168, 149, 116, 0.2);
+  flex-shrink: 0;
+}
+
+
+/* =============================================
+   SECTION LABEL — small uppercase above titles
+   ============================================= */
+.section-label {
+  font-family: 'Lora', serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #D17A2C;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+
+/* =============================================
+   ID SELECTOR — #about  /  CLASS — .about
+   ============================================= */
+#about,
+.about {
+  padding: 100px 48px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#about p,
+.about > p {
+  font-size: 1.02rem;
+  color: #A89574;
+  margin-top: 24px;
+  line-height: 1.7;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Three feature pills inside About */
+.about-features {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 56px;
+  flex-wrap: wrap;
+}
+
+.feature-item {
+  background-color: #1A130E;
+  border: 1px solid rgba(168, 149, 116, 0.18);
+  border-radius: 6px;
+  padding: 32px 28px;
+  flex: 1;
+  min-width: 180px;
+  max-width: 240px;
+  text-align: center;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.feature-item:hover {
+  border-color: rgba(209, 122, 44, 0.5);
+  transform: translateY(-6px);
+}
+
+.feature-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.feature-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #F0E6D1;
+  margin-bottom: 8px;
+}
+
+.feature-desc {
+  font-family: 'Lora', serif;
+  font-size: 0.88rem;
+  color: #A89574;
+  line-height: 1.6;
+}
+
+
+/* =============================================
+   CLASS SELECTOR — .sectiontitle (h2 headings)
+   ============================================= */
+.sectiontitle {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.4rem;
+  font-weight: 600;
+  text-align: center;
+  color: #F0E6D1;
+  letter-spacing: -0.01em;
+  margin-bottom: 16px;
+}
+
+
+/* =============================================
+   H1 — Element Selector
+   ============================================= */
+h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+}
+
+
+/* =============================================
+   H2 — Element Selector
+   ============================================= */
+h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+}
+
+
+/* =============================================
+   H3 — Card Titles
+   ============================================= */
+h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #F0E6D1;
+  margin: 14px 0 10px;
+}
+
+
+/* =============================================
+   ARTICLE — Cards (Food & Restaurant)
+   card spec from design system
+   ============================================= */
+article {
+  background-color: #1A130E;
+  color: #F0E6D1;
+  border: 1px solid rgba(168, 149, 116, 0.18);
+  border-radius: 6px;
+  padding: 24px;
+  text-align: left;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+article:hover {
+  transform: translateY(-8px);
+  border-color: rgba(209, 122, 44, 0.45);
+}
+
+article img {
+  border-radius: 4px;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+article:hover img {
+  transform: scale(1.03);
+}
+
+article p {
+  font-family: 'Lora', serif;
+  font-size: 0.9rem;
+  color: #A89574;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Card badge (Trending, Chef's Pick, New) */
+.card-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background-color: #D17A2C;
+  color: #F0E6D1;
+  font-family: 'Lora', serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 2px;
+  z-index: 2;
+}
+
+/* Card meta row: cuisine tag + rating */
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 14px 0 4px;
+}
+
+.card-tag {
+  font-family: 'Lora', serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #A89574;
+}
+
+.card-rating {
+  font-family: 'Lora', serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #D17A2C;
+}
+
+/* Card footer row: price + button */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.card-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #F0E6D1;
+}
+
+
+/* =============================================
+   ID SELECTOR — #best-sellers  /  CLASS — .bestsellers
+   ============================================= */
+#best-sellers,
+.bestsellers {
+  padding: 100px 48px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+#best-sellers .sectiontitle,
+.bestsellers .sectiontitle {
+  margin-bottom: 56px;
+}
+
+#best-sellers > article,
+.bestsellers > article {
+  display: inline-block;
+  width: calc(25% - 18px);
+  vertical-align: top;
+  margin: 9px;
+}
+
+
+/* =============================================
+   ID SELECTOR — #best-restaurants
+   ============================================= */
+#best-restaurants {
+  padding: 100px 48px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+#best-restaurants .sectiontitle {
+  margin-bottom: 56px;
+}
+
+#best-restaurants > article {
+  display: inline-block;
+  width: calc(50% - 18px);
+  vertical-align: top;
+  margin: 9px;
+}
+
+#best-restaurants article img {
+  height: 260px;
+}
+
+
+/* =============================================
+   ID SELECTOR — #top-restaurants
+   ============================================= */
+#top-restaurants {
+  padding: 100px 48px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+#top-restaurants .sectiontitle {
+  margin-bottom: 56px;
+}
+
+#top-restaurants > article {
+  display: inline-block;
+  width: calc(50% - 18px);
+  vertical-align: top;
+  margin: 9px;
+}
+
+#top-restaurants article img {
+  height: 260px;
+}
+
+
+/* =============================================
+   ID SELECTOR — #contact  (Contact Form)
+   ============================================= */
+#contact {
+  padding: 100px 48px;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+#contact .sectiontitle {
+  margin-bottom: 48px;
+}
+
+#contact form {
+  background-color: #1A130E;
+  border: 1px solid rgba(168, 149, 116, 0.18);
+  border-radius: 6px;
+  padding: 48px 44px;
+}
+
+#contact div {
+  margin-bottom: 28px;
+}
+
+label {
+  display: block;
+  font-family: 'Lora', serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #A89574;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 2px;
+  border: 1px solid rgba(168, 149, 116, 0.25);
+  background-color: #0F0B08;
+  color: #F0E6D1;
+  font-family: 'Lora', serif;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.25s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus {
+  border-color: #D17A2C;
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+input[type="tel"]::placeholder {
+  color: rgba(168, 149, 116, 0.4);
+  font-style: italic;
+}
+
+
+/* =============================================
+   CLASS SELECTOR — .btn
+   Button spec from design system:
+     background: tertiary (#D17A2C)
+     text: on-primary (#F0E6D1)
+     rounded: md (4px)
+     padding: 12px 20px
+   ============================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #F0E6D1;
+  background-color: #D17A2C;
+  border-radius: 4px;
+  border: none;
+  font-family: 'Lora', serif;
+  font-weight: 600;
+  font-size: 0.74rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background-color: #b8691f;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+  background-color: #9d591a;
+}
+
+/* Full-width submit button in contact form */
+#contact-submit-btn {
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
+  font-size: 0.8rem;
+  padding: 14px 20px;
+}
+
+
+/* CLASS SELECTOR — .btnlogo */
+.btnlogo {
+  height: 16px;
+  width: 16px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+}
+
+
+/* =============================================
+   FOOTER
+   ============================================= */
+footer {
+  background-color: #1A130E;
+  border-top: 1px solid rgba(168, 149, 116, 0.2);
+  padding: 64px 48px 40px;
+  text-align: center;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.footer-tagline {
+  font-family: 'Lora', serif;
+  font-size: 0.95rem;
+  color: #A89574;
+  max-width: 480px;
+  margin: 16px auto 0;
+  line-height: 1.7;
+}
+
+footer p {
+  font-family: 'Lora', serif;
+  font-size: 0.82rem;
+  color: rgba(168, 149, 116, 0.5);
+  margin-top: 36px;
+}
+
+footer ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 40px 0 0;
+  flex-wrap: wrap;
+}
+
+footer ul li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-family: 'Lora', serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #A89574;
+  padding: 10px 20px;
+  border-radius: 2px;
+  border: 1px solid rgba(168, 149, 116, 0.22);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+footer ul li a:hover {
+  color: #F0E6D1;
+  border-color: rgba(209, 122, 44, 0.5);
+}
+
+footer ul li a img {
+  border-radius: 3px;
+  transition: transform 0.25s ease;
+}
+
+footer ul li a:hover img {
+  transform: scale(1.15);
+}
+
+
+/* =============================================
+   RESPONSIVE — Tablet
+   ============================================= */
+@media (max-width: 1024px) {
+  #best-sellers > article,
+  .bestsellers > article {
+    width: calc(50% - 18px);
+  }
+}
+
+@media (max-width: 900px) {
+  .heading {
+    font-size: 3.5rem;
+  }
+
+  #best-restaurants > article,
+  #top-restaurants > article {
+    width: calc(100% - 18px);
+  }
+}
+
+
+/* =============================================
+   RESPONSIVE — Mobile
+   ============================================= */
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    padding: 16px 24px;
+    gap: 14px;
+  }
+
+  .navlist {
+    justify-content: center;
+  }
+
+  .navitem {
+    padding: 8px 10px;
+    font-size: 0.68rem;
+  }
+
+  #home,
+  .header {
+    padding: 72px 24px 64px;
+  }
+
+  .heading {
+    font-size: clamp(2.2rem, 8vw, 3rem);
+  }
+
+  .hero-stats {
+    flex-direction: column;
+  }
+
+  .stat-divider {
+    width: 80%;
+    height: 1px;
+  }
+
+  #best-sellers > article,
+  .bestsellers > article {
+    width: calc(100% - 18px);
+  }
+
+  #best-sellers,
+  .bestsellers,
+  #best-restaurants,
+  #top-restaurants,
+  #contact,
+  #about,
+  .about {
+    padding: 64px 24px;
+  }
+
+  #contact form {
+    padding: 32px 24px;
+  }
+
+  .sectiontitle {
+    font-size: 1.9rem;
+  }
+
+  .about-features {
+    flex-direction: column;
+    align-items: center;
+  }
+}
